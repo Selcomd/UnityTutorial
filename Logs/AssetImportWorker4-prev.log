@@ -1,0 +1,432 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.3/staging' branch; Version is '6000.3.12f1 (fca03ac9b0d5) revision 16556090'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) Core' Language: 'en' Physical Memory: 31895 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Yahir" at "2026-04-09T20:29:29.5192712Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-04-09T20:29:29Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.12f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker4
+-projectPath
+C:/Users/Yahir/PycharmProjects/P5/src/Player/Tutorial
+-logFile
+Logs/AssetImportWorker4.log
+-srvPort
+54709
+-licensingIpc
+LicenseClient-Yahir
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Yahir/PycharmProjects/P5/src/Player/Tutorial
+C:/Users/Yahir/PycharmProjects/P5/src/Player/Tutorial
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [75300]  Target information:
+
+Player connection [75300]  * "[IP] 10.5.0.2 [Port] 0 [Flags] 2 [Guid] 1722474820 [EditorId] 1722474820 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-ALSCT5B) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [75300]  * "[IP] 100.64.79.91 [Port] 0 [Flags] 2 [Guid] 1722474820 [EditorId] 1722474820 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-ALSCT5B) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [75300] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [75300] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 73.83 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.12f1 (fca03ac9b0d5)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Yahir/PycharmProjects/P5/src/Player/Tutorial/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4090 (ID=0x2684)
+    Vendor:   NVIDIA
+    VRAM:     24138 MB
+    Driver:   32.0.15.9579
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-Yahir"
+[Licensing::IpcConnector] LicenseClient-Yahir channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Yahir-6000.3.12" at "2026-04-09T20:29:30.4806561Z"
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56016
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              83a983825bf14a95aacb9de571a5762c
+  Correlation Id:          05c35b191bb65ec6256d7534adda9695
+  External correlation Id: 3110559129598329065
+  Machine Id:              VfTIzRKSvupzWSCH20QdZpkr0pI=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Yahir-6000.3.12" (connect: 0.00s, validation: 0.00s, handshake: 0.92s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Yahir-6000.3.12-notifications" at "2026-04-09T20:29:31.4022578Z"
+[Licensing::Module] Licensing Background thread has ended after 1.88s
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.114642 seconds.
+- Loaded All Assemblies, in 10.193 seconds
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.333 seconds
+Domain Reload Profiling: 10524ms
+	BeginReloadAssembly (8389ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (472ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (149ms)
+	LoadAllAssembliesAndSetupDomain (1171ms)
+		LoadAssemblies (8386ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1168ms)
+			TypeCache.Refresh (1167ms)
+				TypeCache.ScanAssembly (884ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (334ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (297ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (35ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (60ms)
+			ProcessInitializeOnLoadAttributes (116ms)
+			ProcessInitializeOnLoadMethodAttributes (83ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-YSE5-3SHA-ZTQN-BMJ3-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 1375923167704-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  8.142 seconds
+Refreshing native plugins compatible for Editor in 1.01 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.729 seconds
+Domain Reload Profiling: 8867ms
+	BeginReloadAssembly (132ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (21ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (32ms)
+	LoadAllAssembliesAndSetupDomain (7935ms)
+		LoadAssemblies (7456ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (552ms)
+			TypeCache.Refresh (475ms)
+				TypeCache.ScanAssembly (462ms)
+			BuildScriptInfoCaches (64ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (730ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (511ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (1ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (114ms)
+			ProcessInitializeOnLoadAttributes (332ms)
+			ProcessInitializeOnLoadMethodAttributes (54ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 1.01 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6224 unused Assets / (4.6 MB). Loaded Objects now: 7041.
+Memory consumption went from 151.5 MB to 146.9 MB.
+Total: 8.565000 ms (FindLiveObjects: 0.600900 ms CreateObjectMapping: 0.445000 ms MarkObjects: 5.014800 ms  DeleteObjects: 2.503600 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 81021.742836 seconds.
+  path: Assets/SportCar/Models/SportCar_5/Textures
+  artifactKey: Guid(4577008614dbab24e9211ce9ee1291f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/SportCar_5/Textures using Guid(4577008614dbab24e9211ce9ee1291f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cbaef5d24244e7446a4b3bb08b21a4b7') in 0.0077423 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.018274 seconds.
+  path: Assets/SportCar/Models/SportCar_5/Textures/Body_Mixed_AO.png
+  artifactKey: Guid(291249706fc3f5a4aa38e148f6ffe563) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/SportCar_5/Textures/Body_Mixed_AO.png using Guid(291249706fc3f5a4aa38e148f6ffe563) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c314488d95059b072b70ec9f4c611fc7') in 0.0516324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/SportCar/Models/SportCar_5/Textures/Rear_Light_Base_Color.png
+  artifactKey: Guid(af018ce861aae1045bb9312cbc73d845) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/SportCar_5/Textures/Rear_Light_Base_Color.png using Guid(af018ce861aae1045bb9312cbc73d845) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ff0112530be5831ea6866e2f0809b872') in 0.0126195 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.577897 seconds.
+  path: Assets/SportCar/Models/Wheel/Lowpoly
+  artifactKey: Guid(4f95517583b9c474ca4d1e788769bc12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/Wheel/Lowpoly using Guid(4f95517583b9c474ca4d1e788769bc12) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2c32e429025bd53b3118469d126d2f32') in 0.0005009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.114899 seconds.
+  path: Assets/SportCar/Models/Wheel/Lowpoly/Car_2_Wheel.fbx
+  artifactKey: Guid(985b51633b8d7354ca7b11668f5b5cd8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/Wheel/Lowpoly/Car_2_Wheel.fbx using Guid(985b51633b8d7354ca7b11668f5b5cd8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd7a4de8f95e1f86fd5ed98cdc2ebeb57') in 0.345699 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.851643 seconds.
+  path: Assets/SportCar/Models/Wheel/Lowpoly/Textures
+  artifactKey: Guid(9e5fa0250de781c4187f4ae6f25b015e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/Wheel/Lowpoly/Textures using Guid(9e5fa0250de781c4187f4ae6f25b015e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '38b49d63dae9cdb13cf76be686592fd1') in 0.0006408 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.048844 seconds.
+  path: Assets/SportCar/Models/Wheel/Lowpoly/Textures/Wheel.png
+  artifactKey: Guid(6090c0def99b9694090f486ac585ec2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/Wheel/Lowpoly/Textures/Wheel.png using Guid(6090c0def99b9694090f486ac585ec2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f2dab18368174cd82f34d9badfaeca11') in 0.0126778 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.581204 seconds.
+  path: Assets/SportCar/Models/Wheel/Rings/Ring_1.fbx
+  artifactKey: Guid(d794383273eccfd4c882694de934b5ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/Wheel/Rings/Ring_1.fbx using Guid(d794383273eccfd4c882694de934b5ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e6a52fbd89a08945a306918353f25047') in 0.0207355 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SportCar/Models/Wheel/Rings/Ring_4.fbx
+  artifactKey: Guid(608b5e4488c6f5349bb01978f631408c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/Wheel/Rings/Ring_4.fbx using Guid(608b5e4488c6f5349bb01978f631408c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5b975c6dc0c8a3414b24b7630a055acf') in 0.0311095 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SportCar/Models/Wheel/Rings/Ring_11.fbx
+  artifactKey: Guid(d4b4100a575725f4787e69ac03a32cc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/Wheel/Rings/Ring_11.fbx using Guid(d4b4100a575725f4787e69ac03a32cc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c0413c9e7faec1a5887f4a139f8cdb11') in 0.0338024 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/SportCar/Models/Wheel/Rings/Ring_5.fbx
+  artifactKey: Guid(cdc79304b32d6b4428f793ba513a6193) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/Wheel/Rings/Ring_5.fbx using Guid(cdc79304b32d6b4428f793ba513a6193) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ab50ddde6106093bd7073e5a20228a1f') in 0.0277686 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SportCar/Models/Wheel/Rings/Ring_9.fbx
+  artifactKey: Guid(b9c80de84ccb88048899ce089fd6bce9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/Wheel/Rings/Ring_9.fbx using Guid(b9c80de84ccb88048899ce089fd6bce9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '08e06f3b078c91d736859eb7d2a97d4d') in 0.0313168 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.544996 seconds.
+  path: Assets/SportCar/Models/SportCar_5/Materials/Body.mat
+  artifactKey: Guid(ce1ac2b921fac004984b09fb89c16c04) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/SportCar_5/Materials/Body.mat using Guid(ce1ac2b921fac004984b09fb89c16c04) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ac281a6eb8f78627bef26d2063781626') in 0.0207517 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SportCar/Models/SportCar_5/Materials/Steel.mat
+  artifactKey: Guid(1fb5c8168943dd04aab59f449efad2a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/SportCar_5/Materials/Steel.mat using Guid(1fb5c8168943dd04aab59f449efad2a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b6f4bbb91e3712f2dab5475f21557250') in 0.0075249 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SportCar/Models/SportCar_5/Materials/Undercar.mat
+  artifactKey: Guid(31c282d9bf8e28d4e929546dff34c9ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SportCar/Models/SportCar_5/Materials/Undercar.mat using Guid(31c282d9bf8e28d4e929546dff34c9ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8fed2aed37c4e9ac9704bfe964f34720') in 0.0083712 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.37 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6213 unused Assets / (3.6 MB). Loaded Objects now: 7202.
+Memory consumption went from 159.3 MB to 155.7 MB.
+Total: 10.631100 ms (FindLiveObjects: 1.048500 ms CreateObjectMapping: 0.888200 ms MarkObjects: 6.292100 ms  DeleteObjects: 2.401700 ms)
+
+Prepare: number of updated asset objects reloaded= 4
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-YSE5-3SHA-ZTQN-BMJ3-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 1375923167704-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.779 seconds
+Refreshing native plugins compatible for Editor in 1.04 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.715 seconds
+Domain Reload Profiling: 1493ms
+	BeginReloadAssembly (237ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (20ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (58ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (33ms)
+	LoadAllAssembliesAndSetupDomain (451ms)
+		LoadAssemblies (344ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (207ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (183ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (716ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (543ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (152ms)
+			ProcessInitializeOnLoadAttributes (317ms)
+			ProcessInitializeOnLoadMethodAttributes (60ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 0.91 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6219 unused Assets / (3.6 MB). Loaded Objects now: 7122.
+Memory consumption went from 158.9 MB to 155.3 MB.
+Total: 8.569100 ms (FindLiveObjects: 0.718900 ms CreateObjectMapping: 0.515100 ms MarkObjects: 5.586700 ms  DeleteObjects: 1.747600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
